@@ -59,21 +59,13 @@ Mas:
 
 ## ⚙️ Arquitetura
 L0 — Base confiável (seL4 bindings)
-
 L1 — Contratos formais (UCS + LIL-IR)
-
 L2 — Interface neuro-simbólica (IA opcional)
-
 L3 — Cache de verificação formal
-
 L4 — Bridge SMT (Z3 / CVC5)
-
 L6 — Orquestração de decisões
-
 L7 — Monitor global de invariantes
-
 L8 — Máquina de recuperação
-
 L9 — Ledger auditável
 
 ---
@@ -135,7 +127,7 @@ A melhor contribuição não é adicionar funcionalidade.
 ## 🚀 Como começar
 
 ```bash
-git clone https://github.com/aios-labs/aios-core
+git clone https://github.com/PCOS-labs/aios-core/
 cd aios-core
 cargo build
 cargo test
